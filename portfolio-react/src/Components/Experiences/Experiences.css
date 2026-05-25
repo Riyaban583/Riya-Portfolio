@@ -1,0 +1,406 @@
+/* ================= EXPERIENCES ================= */
+
+.experiences {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 120px 8%;
+
+  background: #050505;
+
+  overflow: hidden;
+}
+
+/* ================= BACKGROUND GLOW ================= */
+
+.experience-blur {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: 0;
+}
+
+.experience-blur-1 {
+  width: 320px;
+  height: 320px;
+
+  background: rgba(200,76,255,0.15);
+
+  top: 0;
+  left: -120px;
+}
+
+.experience-blur-2 {
+  width: 320px;
+  height: 320px;
+
+  background: rgba(255,145,77,0.12);
+
+  bottom: 0;
+  right: -120px;
+}
+
+/* ================= TITLE ================= */
+
+.experiences-title {
+  text-align: center;
+
+  margin-bottom: 80px;
+
+  position: relative;
+  z-index: 1;
+}
+
+.experiences-title h1 {
+  font-size: 72px;
+
+  margin-bottom: 14px;
+
+  background: linear-gradient(90deg, #c84cff, #ff914d);
+
+  -webkit-background-clip: text;
+
+  color: transparent;
+}
+
+.experiences-title p {
+  font-size: 20px;
+  color: #cfcfcf;
+}
+
+/* ================= TIMELINE ================= */
+
+.timeline-line {
+  position: absolute;
+
+  top: 260px;
+  bottom: 100px;
+
+  width: 4px;
+
+  background: linear-gradient(#c84cff, #ff914d);
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  z-index: 0;
+
+  border-radius: 20px;
+}
+
+/* ================= CONTAINER ================= */
+
+.experiences-container {
+  width: 100%;
+  max-width: 1200px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 60px;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= CARD ================= */
+
+.experiences-format {
+  position: relative;
+
+  width: 45%;
+
+  padding: 40px;
+
+  border-radius: 24px;
+
+  background: rgba(255,255,255,0.04);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(16px);
+
+  transition: 0.5s ease;
+
+  overflow: hidden;
+}
+
+/* Left Cards */
+
+.experiences-format:nth-child(odd) {
+  align-self: flex-start;
+}
+
+/* Right Cards */
+
+.experiences-format:nth-child(even) {
+  align-self: flex-end;
+}
+
+/* Hover */
+
+.experiences-format:hover {
+  transform: translateY(-10px);
+
+  border-color: rgba(200,76,255,0.35);
+
+  box-shadow:
+    0 15px 40px rgba(200,76,255,0.15);
+}
+
+/* ================= TIMELINE DOT ================= */
+
+.timeline-dot {
+  position: absolute;
+
+  top: 45px;
+
+  width: 22px;
+  height: 22px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(90deg, #c84cff, #ff914d);
+
+  box-shadow:
+    0 0 20px rgba(200,76,255,0.7);
+
+  z-index: 2;
+}
+
+/* Left Dot */
+
+.experiences-format:nth-child(odd) .timeline-dot {
+  right: -58px;
+}
+
+/* Right Dot */
+
+.experiences-format:nth-child(even) .timeline-dot {
+  left: -58px;
+}
+
+/* ================= ROLE ================= */
+
+.experiences-format h3 {
+  font-size: 24px;
+
+  color: #ff914d;
+
+  margin-bottom: 18px;
+}
+
+/* ================= TAG ================= */
+
+.experience-tag {
+  display: inline-block;
+
+  width: fit-content;
+
+  padding: 8px 18px;
+
+  border-radius: 30px;
+
+  background: rgba(200,76,255,0.12);
+
+  border: 1px solid rgba(200,76,255,0.3);
+
+  color: #ff914d;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  margin-bottom: 18px;
+
+  transition: 0.4s ease;
+}
+
+.experiences-format:hover .experience-tag {
+  background: linear-gradient(90deg, #c84cff, #ff914d);
+
+  color: white;
+}
+
+/* ================= COMPANY ================= */
+
+.experiences-format h2 {
+  font-size: 34px;
+
+  margin-bottom: 22px;
+
+  line-height: 1.4;
+
+  background: linear-gradient(90deg, #c84cff, #ff914d);
+
+  -webkit-background-clip: text;
+
+  color: transparent;
+}
+
+/* ================= DESCRIPTION ================= */
+
+.experiences-format p {
+  font-size: 19px;
+
+  line-height: 1.9;
+
+  color: #d8d8d8;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+  .timeline-line {
+    left: 30px;
+  }
+
+  .experiences-format {
+    width: 100%;
+
+    align-self: flex-start !important;
+
+    margin-left: 60px;
+  }
+
+  .timeline-dot {
+    left: -42px !important;
+    right: auto !important;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .experiences {
+    padding: 90px 5%;
+  }
+
+  .experiences-title {
+    margin-bottom: 50px;
+  }
+
+  .experiences-title h1 {
+    font-size: 42px;
+  }
+
+  .experiences-title p {
+    font-size: 15px;
+  }
+
+  /* Timeline */
+
+  .timeline-line {
+    left: 14px;
+
+    top: 220px;
+
+    width: 3px;
+  }
+
+  /* Container */
+
+  .experiences-container {
+    gap: 28px;
+  }
+
+  /* Cards */
+
+  .experiences-format {
+    width: calc(100% - 28px);
+
+    margin-left: 28px;
+
+    padding: 22px 18px;
+
+    border-radius: 18px;
+
+    box-sizing: border-box;
+  }
+
+  /* Dot */
+
+  .timeline-dot {
+    width: 16px;
+    height: 16px;
+
+    left: -22px !important;
+
+    top: 28px;
+  }
+
+  /* Text */
+
+  .experiences-format h3 {
+    font-size: 15px;
+
+    margin-bottom: 10px;
+  }
+
+  .experience-tag {
+    font-size: 13px;
+
+    padding: 6px 14px;
+
+    margin-bottom: 14px;
+  }
+
+  .experiences-format h2 {
+    font-size: 22px;
+
+    line-height: 1.4;
+
+    margin-bottom: 16px;
+  }
+
+  .experiences-format p {
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .experiences {
+    padding: 80px 4%;
+  }
+
+  .experiences-title h1 {
+    font-size: 34px;
+  }
+
+  .experiences-format {
+    width: calc(100% - 24px);
+
+    margin-left: 24px;
+
+    padding: 18px 15px;
+  }
+
+  .timeline-line {
+    left: 12px;
+  }
+
+  .timeline-dot {
+    left: -19px !important;
+
+    width: 14px;
+    height: 14px;
+  }
+
+  .experiences-format h2 {
+    font-size: 20px;
+  }
+
+  .experiences-format p {
+    font-size: 13px;
+
+    line-height: 1.8;
+  }
+}

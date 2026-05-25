@@ -1,0 +1,318 @@
+/* ================= ABOUT ================= */
+
+.about {
+  position: relative;
+  padding: 120px 8%;
+  background: #070707;
+  color: white;
+  overflow: hidden;
+}
+
+/* ================= BACKGROUND GLOW ================= */
+
+.about-blur {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: 0;
+}
+
+.about-blur-1 {
+  width: 300px;
+  height: 300px;
+  background: rgba(200, 76, 255, 0.15);
+
+  top: 0;
+  left: -100px;
+}
+
+.about-blur-2 {
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 145, 77, 0.12);
+
+  bottom: 0;
+  right: -100px;
+}
+
+/* ================= TITLE ================= */
+
+.about-title {
+  text-align: center;
+  margin-bottom: 70px;
+  position: relative;
+  z-index: 1;
+}
+
+.about-title h1 {
+  font-size: 68px;
+  margin-bottom: 12px;
+
+  background: linear-gradient(90deg, #c84cff, #ff914d);
+
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.about-title p {
+  font-size: 20px;
+  color: #cfcfcf;
+}
+
+/* ================= MAIN SECTION ================= */
+
+.about-sections {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= RIGHT CONTENT ================= */
+
+.about-right {
+  width: 100%;
+  max-width: 1100px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+
+/* ================= ABOUT PARAGRAPH ================= */
+
+.about-para {
+  width: 100%;
+
+  padding: 45px;
+
+  border-radius: 28px;
+
+  background: rgba(255,255,255,0.04);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(16px);
+
+  transition: 0.5s ease;
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.about-para:hover {
+  transform: translateY(-10px);
+
+  border-color: rgba(200,76,255,0.35);
+
+  box-shadow:
+    0 15px 40px rgba(200,76,255,0.15);
+}
+
+.about-para p {
+  font-size: 23px;
+  line-height: 2;
+
+  color: #d8d8d8;
+}
+
+.about-para strong {
+  color: #ff914d;
+}
+
+/* ================= SKILLS ================= */
+
+.about-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.about-skill {
+  background: rgba(255,255,255,0.04);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  padding: 22px;
+
+  border-radius: 20px;
+
+  transition: 0.5s ease;
+
+  overflow: hidden;
+}
+
+.about-skill:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(200,76,255,0.35);
+
+  box-shadow:
+    0 12px 35px rgba(200,76,255,0.15);
+}
+
+/* ================= SKILL INFO ================= */
+
+.skill-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 14px;
+}
+
+.skill-info p {
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.skill-info span {
+  color: #ff914d;
+  font-weight: 600;
+}
+
+/* ================= SKILL BAR ================= */
+
+.skill-bar {
+  width: 100%;
+  height: 12px;
+
+  background: rgba(255,255,255,0.08);
+
+  border-radius: 30px;
+
+  overflow: hidden;
+}
+
+/* ================= SKILL FILL ================= */
+
+.skill-fill {
+  height: 100%;
+
+  border-radius: 30px;
+
+  background: linear-gradient(90deg, #c84cff, #ff914d);
+
+  width: 0;
+
+  transition: width 2s ease;
+}
+
+/* ================= DYNAMIC SKILL ANIMATION ================= */
+
+.about-skill.aos-animate .react {
+  width: 85%;
+}
+
+.about-skill.aos-animate .node {
+  width: 80%;
+}
+
+.about-skill.aos-animate .mongo {
+  width: 75%;
+}
+
+.about-skill.aos-animate .dsa {
+  width: 70%;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  .about {
+    padding: 90px 5%;
+  }
+
+  .about-title {
+    margin-bottom: 45px;
+  }
+
+  .about-title h1 {
+    font-size: 42px;
+  }
+
+  .about-title p {
+    font-size: 15px;
+  }
+
+  .about-right {
+    gap: 30px;
+  }
+
+  /* About Box */
+
+  .about-para {
+    width: 100%;
+
+    padding: 22px;
+
+    border-radius: 20px;
+
+    gap: 22px;
+
+    box-sizing: border-box;
+  }
+
+  .about-para p {
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    word-break: break-word;
+  }
+
+  /* Skills */
+
+  .about-skills {
+    gap: 20px;
+  }
+
+  .about-skill {
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+  .skill-info p {
+    font-size: 15px;
+  }
+
+  .skill-info span {
+    font-size: 14px;
+  }
+
+  .skill-bar {
+    height: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .about {
+    padding: 80px 4%;
+  }
+
+  .about-title h1 {
+    font-size: 34px;
+  }
+
+  .about-title p {
+    font-size: 14px;
+  }
+
+  .about-para {
+    padding: 18px;
+  }
+
+  .about-para p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .about-skill {
+    padding: 16px;
+  }
+}

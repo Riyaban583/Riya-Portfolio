@@ -1,0 +1,248 @@
+/* ================= GLOBAL ================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: #0f0f0f;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  width: 100%;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 5%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-sizing: border-box;
+  transition: 0.4s ease;
+  backdrop-filter: blur(12px);
+  background: rgba(10, 10, 10, 0.6);
+}
+
+/* Sticky Navbar */
+
+.navbar-sticky {
+  background: rgba(15, 15, 15, 0.92);
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* ================= LOGO ================= */
+
+.logo-text {
+  font-size: 36px;
+  font-weight: 800;
+  white-space: nowrap;
+  background: linear-gradient(90deg, #c84cff, #ff914d);
+  -webkit-background-clip: text;
+  color: transparent;
+  cursor: pointer;
+  transition: 0.4s ease;
+  animation: floatLogo 3s ease-in-out infinite;
+}
+
+.logo-text:hover {
+  transform: scale(1.05);
+}
+
+@keyframes floatLogo {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* ================= MENU ================= */
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li {
+  position: relative;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: white;
+  font-size: 17px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-menu li a:hover {
+  color: #ff914d;
+}
+
+/* Underline Animation */
+
+.nav-menu li::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 0%;
+  height: 3px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #c84cff, #ff914d);
+  transition: 0.4s ease;
+}
+
+.nav-menu li:hover::after,
+.nav-menu li.active::after {
+  width: 100%;
+}
+
+.nav-menu li.active a {
+  color: #ff914d;
+}
+
+/* ================= BUTTON ================= */
+
+.nav-connect {
+  padding: 13px 24px;
+  border-radius: 50px;
+  background: linear-gradient(267deg, #DA7C25, #B923E1);
+  cursor: pointer;
+  transition: 0.4s ease;
+  white-space: nowrap;
+}
+
+.nav-connect a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-connect:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 10px 25px rgba(185, 35, 225, 0.45);
+}
+
+/* ================= MOBILE ICONS ================= */
+
+.nav-mob-open,
+.nav-mob-close {
+  display: none;
+}
+
+/* ================= MOBILE VIEW ================= */
+
+@media (max-width: 992px) {
+
+  .nav-connect {
+    display: none;
+  }
+
+  .nav-menu {
+    gap: 22px;
+  }
+
+  .logo-text {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 18px 20px;
+    height: 80px;
+  }
+
+  .logo-text {
+    font-size: 28px;
+  }
+
+  .nav-mob-open {
+    display: block;
+    width: 28px;
+    cursor: pointer;
+    z-index: 1001;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 260px;
+    height: 100vh;
+    background: rgba(15, 15, 15, 0.98);
+    backdrop-filter: blur(14px);
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 100px;
+    padding-left: 35px;
+    gap: 35px;
+    transition: right 0.5s ease;
+    z-index: 1000;
+  }
+
+  .nav-menu li a {
+    font-size: 21px;
+  }
+
+  .nav-mob-close {
+    display: block;
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 25px;
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .logo-text {
+    font-size: 24px;
+  }
+
+  .nav-menu {
+    width: 230px;
+    padding-left: 28px;
+  }
+
+  .nav-menu li a {
+    font-size: 18px;
+  }
+}
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#c84cff, #ff914d);
+  border-radius: 20px;
+}
