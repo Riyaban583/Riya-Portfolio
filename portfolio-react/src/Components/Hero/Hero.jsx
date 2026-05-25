@@ -56,7 +56,8 @@ const Hero = () => {
 
       {/* Heading */}
       <h1>
-        Hi, I'm <span>Riya Bansal</span>
+        Hi, I'm <br />
+        <span>Riya Bansal</span>
         <br />
         <span className="role">
           Full-Stack Developer (MERN)
