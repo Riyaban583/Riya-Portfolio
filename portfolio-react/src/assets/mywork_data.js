@@ -24,13 +24,20 @@ const mywork_data = [
   },
 
   {
-    w_title: "Real Estate Website",
-    w_desc:
-      "A modern and responsive real estate website showcasing elegant property listings with clean UI and optimized frontend performance.",
-    w_img: project2_img,
-    w_tech: ["React", "Tailwind CSS","Express","MongoDB", "Node.js", "AI APIs",],
-    w_github: "https://github.com/Riyaban583/Real-Estate",
-  },
+  w_title: "Apple iPhone 15 Pro — 3D Product Showcase",
+  w_desc:
+    "A premium 3D Apple-inspired product showcase featuring smooth GSAP animations, interactive product visualization, responsive design, and an immersive user experience that highlights modern frontend development techniques.",
+  w_img: project2_img,
+  w_tech: [
+    "React",
+    "Three.js",
+    "React Three Fiber",
+    "GSAP",
+    "Tailwind CSS",
+    "Vite",
+  ],
+  w_github: "https://github.com/Riyaban583/3D-Apple-Website",
+},
 
   {
     w_title: "Thumblify — AI Thumbnail Generator",
@@ -60,6 +67,7 @@ const mywork_data = [
     w_tech: [
       "React",
       "Node.js",
+      "Next.js",
       "Express",
       "MongoDB",
       "JWT",
@@ -69,37 +77,38 @@ const mywork_data = [
   },
     /* ================= BLOCKCHAIN ================= */
  {
-    w_title: "Salok University — University Management Website",
-    w_desc:
-      "A responsive university management website designed for students and faculty with modern UI, course sections, admission features, and interactive frontend components for an enhanced user experience.",
-    w_img: project5_img,
-    w_tech: [
-      "React",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "CSS",
-    ],
-    w_github: "https://github.com/Riyaban583/Salok-University",
-  },
+  w_title: "Bank Statement Digitizer & Reconciliation System",
+  w_desc:
+    "A full-stack financial management application that digitizes bank statements by extracting transaction data using an intelligent parser. The system automates transaction categorization, reconciliation, and financial record management while providing secure authentication and an intuitive dashboard for efficient financial analysis.",
+  w_img: project5_img,
+  w_tech: [
+    "Next.js",
+    "React",
+    "Node.js",
+    "Firebase",
+    "REST APIs",
+    "Tailwind CSS",
+  ],
+  w_github: "https://github.com/Riyaban583/bank-statement-digitizer",
+},
 
   /* ================= SALOK UNIVERSITY ================= */
 
  {
-  w_title: "Quick AI — AI Powered Content Generator",
+  w_title: "AI ChatBot — Real-Time Conversational Assistant",
   w_desc:
-    "An AI-powered content generation platform that creates high-quality text outputs using prompt-based inputs. Includes secure authentication, responsive UI, optimized API integration, and modern full-stack architecture.",
+    "A real-time AI chatbot that provides intelligent, context-aware conversations using AI APIs. Features a responsive chat interface, instant responses, conversation history, and a modern user experience built with a scalable full-stack architecture.",
   w_img: project6_img,
   w_tech: [
     "React",
     "Node.js",
-    "Express",
+    "Express.js",
     "AI APIs",
-    "JWT",
     "MongoDB",
+    "JWT",
     "CSS",
   ],
-  w_github: "https://github.com/Riyaban583/QUICKAI",
+  w_github: "https://github.com/Riyaban583/ChatApp",
 },
 
 
