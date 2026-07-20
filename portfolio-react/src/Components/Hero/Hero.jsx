@@ -66,11 +66,15 @@ const Hero = () => {
 
       {/* Paragraph */}
       <p>
-        Full-Stack Web Developer with hands-on experience in building
-        responsive, scalable, and user-focused applications using the
-        MERN stack. Strong in React.js, Node.js, and REST APIs, with
-        a solid foundation in Data Structures and Algorithms.
-      </p>
+  Passionate <span className="highlight">Full-Stack Developer</span> with
+  hands-on experience in building responsive, scalable, and user-centric web
+  applications. Skilled in <span className="highlight">React.js, Next.js, Node.js, Express.js</span>,
+  <span className="highlight"> MongoDB & PostgreSQL</span>,
+  <span className="highlight"> JavaScript, Tailwind CSS, Prisma</span>,
+  <span className="highlight"> Git, REST APIs & DSA</span>. Currently expanding
+  my expertise in <span className="highlight">Cloud, DevOps & AI</span> to build
+  modern, production-ready solutions.
+</p>
 
       {/* Stats */}
       <div className="hero-stats">
@@ -81,7 +85,7 @@ const Hero = () => {
         </div>
 
         <div className="hero-stat-card">
-          <h2>300+</h2>
+          <h2>400+</h2>
           <p>DSA Problems Solved</p>
         </div>
 

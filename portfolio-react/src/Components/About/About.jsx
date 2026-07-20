@@ -1,123 +1,149 @@
-import React from 'react'
-import './About.css'
+import React from "react";
+import "./About.css";
 
 const About = () => {
-  return (
-    <div id='about' className='about'>
+  const skills = [
+    { name: "React.js", level: "90%" },
+    { name: "Next.js", level: "85%" },
+    { name: "Node.js & Express.js", level: "83%" },
+    { name: "MongoDB & PostgreSQL", level: "80%" },
+     { name: "REST APIs & Auth", level: "75%" },
+      { name: "DSA & Problem Solving", level: "82%" },
+    { name: "Docker", level: "70%" },
+    { name: "Cloud Fundamentals", level: "65%" },
+   
+  ];
 
+  const technologies = [
+    "React.js",
+    "Next.js",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "PostgreSQL",
+    "Tailwind CSS",
+    "Prisma",
+    "Git& GitHub",
+    "TypeScript",
+    "REST APIs",
+    "JWT Auth",
+    "DSA",
+    "Docker",
+    "Cloud",
+    "DevOps",
+  ];
+
+  return (
+    <div id="about" className="about">
       {/* Background Glow */}
       <div className="about-blur about-blur-1"></div>
       <div className="about-blur about-blur-2"></div>
 
       {/* Title */}
-      <div
-        className="about-title"
-        data-aos="fade-down"
-      >
-        <h1>About Me</h1>
-        <p>Passionate MERN Stack Developer & Problem Solver</p>
+      <div className="about-title" data-aos="fade-down">
+      
+        <h1>
+          <span> About Me</span>
+        </h1>
+
+        <p>Passionate Full-Stack Developer crafting modern web experiences.</p>
       </div>
 
       {/* Main Section */}
       <div className="about-sections">
-
         <div className="about-right">
 
-          {/* About Content */}
-          <div
-            className="about-para"
-            data-aos="fade-up"
-          >
+          {/* About Card */}
+          <div className="about-card" data-aos="fade-up">
 
-            <p>
-              I am <strong>Riya Bansal</strong>, a passionate and dedicated
-              <strong> MERN Stack Developer</strong> currently pursuing my
-              <strong> Computer Science & Engineering</strong> degree from
-              <strong> Rajasthan Technical University, Kota</strong>.
-            </p>
+           <div className="about-para">
 
-            <p>
-              I specialize in building modern, responsive, and scalable
-              full-stack web applications using
-              <strong> React.js, Node.js, Express.js, MongoDB, and MySQL</strong>.
-              I enjoy creating attractive user interfaces and developing
-              powerful backend systems.
-            </p>
+  <p>
+    I'm <strong>Riya Bansal</strong>, a Computer Science & Engineering
+    student at <strong>Rajasthan Technical University (RTU), Kota</strong>.
+    I enjoy turning ideas into interactive, scalable, and user-friendly web
+    applications that combine clean design with efficient backend logic.
+  </p>
 
-            <p>
-              Alongside web development, I continuously strengthen my
-              <strong> Data Structures & Algorithms</strong> skills to improve
-              problem-solving abilities and write optimized code. I love
-              exploring new technologies, collaborating with teams, and
-              building impactful real-world projects.
-            </p>
+  <p>
+    My core expertise lies in
+    <strong> React.js, Next.js, Node.js, Express.js, MongoDB, PostgreSQL,
+    JavaScript,</strong> and
+    <strong> REST APIs</strong>. From designing responsive interfaces to
+    developing secure backend services and database architecture, I enjoy
+    working across the complete development lifecycle.
+  </p>
+
+  <p>
+    Beyond development, I continuously strengthen my
+    <strong> Data Structures & Algorithms</strong> skills to write efficient
+    and optimized solutions. I'm also expanding my knowledge in
+    <strong> Cloud Computing, Docker, DevOps,</strong> and
+    <strong> AI-powered applications</strong> to build scalable,
+    production-ready software that creates real-world impact.
+  </p>
+
+</div>
+          </div>
+
+          {/* Technical Skills */}
+
+          <div className="about-skills" data-aos="fade-up">
+
+            <h3>Technical Skills</h3>
+
+            {skills.map((skill, index) => (
+
+              <div
+                className="about-skill"
+                key={index}
+                data-aos="zoom-in"
+                data-aos-delay={index * 50}
+              >
+                <div className="skill-info">
+                  <p>{skill.name}</p>
+
+                  <span>{skill.level}</span>
+                </div>
+
+                <div className="skill-bar">
+
+                  <div
+                    className="skill-fill"
+                    style={{ width: skill.level }}
+                  ></div>
+
+                </div>
+
+              </div>
+
+            ))}
 
           </div>
 
-          {/* Skills */}
-          <div className="about-skills">
+          {/* Technologies */}
 
-            {/* React */}
-            <div
-              className="about-skill"
-              data-aos="zoom-in"
-            >
-              <div className="skill-info">
-                <p>React.js</p>
-                <span>85%</span>
-              </div>
+          <div
+            className="about-tech"
+            data-aos="fade-up"
+          >
 
-              <div className="skill-bar">
-                <div className="skill-fill react"></div>
-              </div>
-            </div>
+            <h3>Technologies & Interests</h3>
 
-            {/* Node */}
-            <div
-              className="about-skill"
-              data-aos="zoom-in"
-              data-aos-delay="100"
-            >
-              <div className="skill-info">
-                <p>Node.js & Express.js</p>
-                <span>80%</span>
-              </div>
+            <div className="tech-tags">
 
-              <div className="skill-bar">
-                <div className="skill-fill node"></div>
-              </div>
-            </div>
+              {technologies.map((tech, index) => (
 
-            {/* Mongo */}
-            <div
-              className="about-skill"
-              data-aos="zoom-in"
-              data-aos-delay="200"
-            >
-              <div className="skill-info">
-                <p>MongoDB & MySQL</p>
-                <span>75%</span>
-              </div>
+                <span
+                  key={index}
+                  className="tech-tag"
+                >
+                  {tech}
+                </span>
 
-              <div className="skill-bar">
-                <div className="skill-fill mongo"></div>
-              </div>
-            </div>
+              ))}
 
-            {/* DSA */}
-            <div
-              className="about-skill"
-              data-aos="zoom-in"
-              data-aos-delay="300"
-            >
-              <div className="skill-info">
-                <p>DSA</p>
-                <span>70%</span>
-              </div>
-
-              <div className="skill-bar">
-                <div className="skill-fill dsa"></div>
-              </div>
             </div>
 
           </div>
@@ -125,7 +151,7 @@ const About = () => {
         </div>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default About
+export default About;

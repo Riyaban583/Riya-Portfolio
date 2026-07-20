@@ -70,7 +70,7 @@ const Navbar = () => {
             setMenu("about")
             closeMenu()
           }}>
-            About
+            About Me
           </a>
         </li>
 
@@ -79,7 +79,7 @@ const Navbar = () => {
             setMenu("experiences")
             closeMenu()
           }}>
-            Experience
+            Experiences
           </a>
         </li>
 

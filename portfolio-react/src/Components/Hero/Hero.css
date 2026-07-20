@@ -510,3 +510,10 @@
     font-size: 24px;
   }
 }
+.highlight {
+  background: linear-gradient(90deg, #b923e1, #da7c25);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+}

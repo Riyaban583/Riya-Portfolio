@@ -1,7 +1,7 @@
 const Achievements_Data = [
   {
     s_no: "01",
-    s_name: "Web Developer Intern (Curious Team Learning)",
+    s_name: "Full Stack Developer Intern (Curious Team Learning)",
     s_desc:
       "Worked as a Frontend and Full-Stack Development intern, building responsive and interactive web applications using React.js and modern UI design principles.",
   },
