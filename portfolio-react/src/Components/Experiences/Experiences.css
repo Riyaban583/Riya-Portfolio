@@ -1,406 +1,159 @@
 /* ================= EXPERIENCES ================= */
 
 .experiences {
-  position: relative;
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-
-  padding: 120px 8%;
-
-  background: #050505;
-
-  overflow: hidden;
+  padding: 96px 24px;
+  background-color: var(--bg-primary);
 }
 
-/* ================= BACKGROUND GLOW ================= */
-
-.experience-blur {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(120px);
-  z-index: 0;
+.exp-layout {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 56px;
+  align-items: start;
 }
 
-.experience-blur-1 {
-  width: 320px;
-  height: 320px;
+/* ================= STICKY SIDEBAR ================= */
 
-  background: rgba(200,76,255,0.15);
-
-  top: 0;
-  left: -120px;
+.exp-sidebar {
+  position: sticky;
+  top: 100px;
 }
 
-.experience-blur-2 {
-  width: 320px;
-  height: 320px;
-
-  background: rgba(255,145,77,0.12);
-
-  bottom: 0;
-  right: -120px;
-}
-
-/* ================= TITLE ================= */
-
-.experiences-title {
-  text-align: center;
-
-  margin-bottom: 80px;
-
-  position: relative;
-  z-index: 1;
-}
-
-.experiences-title h1 {
-  font-size: 72px;
-
-  margin-bottom: 14px;
-
-  background: linear-gradient(90deg, #c84cff, #ff914d);
-
-  -webkit-background-clip: text;
-
-  color: transparent;
-}
-
-.experiences-title p {
-  font-size: 20px;
-  color: #cfcfcf;
-}
-
-/* ================= TIMELINE ================= */
-
-.timeline-line {
-  position: absolute;
-
-  top: 260px;
-  bottom: 100px;
-
-  width: 4px;
-
-  background: linear-gradient(#c84cff, #ff914d);
-
-  left: 50%;
-
-  transform: translateX(-50%);
-
-  z-index: 0;
-
-  border-radius: 20px;
-}
-
-/* ================= CONTAINER ================= */
-
-.experiences-container {
-  width: 100%;
-  max-width: 1200px;
-
-  display: flex;
-  flex-direction: column;
-
-  gap: 60px;
-
-  position: relative;
-  z-index: 1;
-}
-
-/* ================= CARD ================= */
-
-.experiences-format {
-  position: relative;
-
-  width: 45%;
-
-  padding: 40px;
-
-  border-radius: 24px;
-
-  background: rgba(255,255,255,0.04);
-
-  border: 1px solid rgba(255,255,255,0.08);
-
-  backdrop-filter: blur(16px);
-
-  transition: 0.5s ease;
-
-  overflow: hidden;
-}
-
-/* Left Cards */
-
-.experiences-format:nth-child(odd) {
-  align-self: flex-start;
-}
-
-/* Right Cards */
-
-.experiences-format:nth-child(even) {
-  align-self: flex-end;
-}
-
-/* Hover */
-
-.experiences-format:hover {
-  transform: translateY(-10px);
-
-  border-color: rgba(200,76,255,0.35);
-
-  box-shadow:
-    0 15px 40px rgba(200,76,255,0.15);
-}
-
-/* ================= TIMELINE DOT ================= */
-
-.timeline-dot {
-  position: absolute;
-
-  top: 45px;
-
-  width: 22px;
-  height: 22px;
-
-  border-radius: 50%;
-
-  background: linear-gradient(90deg, #c84cff, #ff914d);
-
-  box-shadow:
-    0 0 20px rgba(200,76,255,0.7);
-
-  z-index: 2;
-}
-
-/* Left Dot */
-
-.experiences-format:nth-child(odd) .timeline-dot {
-  right: -58px;
-}
-
-/* Right Dot */
-
-.experiences-format:nth-child(even) .timeline-dot {
-  left: -58px;
-}
-
-/* ================= ROLE ================= */
-
-.experiences-format h3 {
-  font-size: 24px;
-
-  color: #ff914d;
-
-  margin-bottom: 18px;
-}
-
-/* ================= TAG ================= */
-
-.experience-tag {
+.exp-kicker {
   display: inline-block;
-
-  width: fit-content;
-
-  padding: 8px 18px;
-
-  border-radius: 30px;
-
-  background: rgba(200,76,255,0.12);
-
-  border: 1px solid rgba(200,76,255,0.3);
-
-  color: #ff914d;
-
-  font-size: 15px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
   font-weight: 600;
-
-  margin-bottom: 18px;
-
-  transition: 0.4s ease;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 12px;
 }
 
-.experiences-format:hover .experience-tag {
-  background: linear-gradient(90deg, #c84cff, #ff914d);
-
-  color: white;
+.exp-heading {
+  font-size: clamp(1.85rem, 3.2vw, 2.4rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 16px;
 }
 
-/* ================= COMPANY ================= */
-
-.experiences-format h2 {
-  font-size: 34px;
-
-  margin-bottom: 22px;
-
-  line-height: 1.4;
-
-  background: linear-gradient(90deg, #c84cff, #ff914d);
-
-  -webkit-background-clip: text;
-
-  color: transparent;
+.exp-summary {
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
 }
 
-/* ================= DESCRIPTION ================= */
+.exp-resume-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--sky-50);
+  border: 1px solid var(--border-strong);
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
 
-.experiences-format p {
-  font-size: 19px;
+.exp-resume-link:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
 
-  line-height: 1.9;
+/* ================= EDITORIAL ROWS ================= */
 
-  color: #d8d8d8;
+.exp-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.exp-row {
+  padding: 28px 20px;
+  border-bottom: 1px solid var(--border-subtle);
+  border-left: 3px solid transparent;
+  transition: background-color 0.2s ease, border-left-color 0.2s ease;
+}
+
+.exp-row:hover {
+  background: var(--bg-secondary);
+  border-left-color: var(--accent-bright);
+}
+
+.exp-row-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.exp-index {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.exp-duration {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+  background: var(--sky-100);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.exp-row-body h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.exp-company {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.exp-desc {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text-secondary);
 }
 
 /* ================= RESPONSIVE ================= */
 
-@media (max-width: 992px) {
-
-  .timeline-line {
-    left: 30px;
-  }
-
-  .experiences-format {
-    width: 100%;
-
-    align-self: flex-start !important;
-
-    margin-left: 60px;
-  }
-
-  .timeline-dot {
-    left: -42px !important;
-    right: auto !important;
-  }
-}
-
-@media (max-width: 768px) {
-
+@media (max-width: 960px) {
   .experiences {
-    padding: 90px 5%;
+    padding: 76px 20px;
   }
 
-  .experiences-title {
-    margin-bottom: 50px;
+  .exp-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
   }
 
-  .experiences-title h1 {
-    font-size: 42px;
-  }
-
-  .experiences-title p {
-    font-size: 15px;
-  }
-
-  /* Timeline */
-
-  .timeline-line {
-    left: 14px;
-
-    top: 220px;
-
-    width: 3px;
-  }
-
-  /* Container */
-
-  .experiences-container {
-    gap: 28px;
-  }
-
-  /* Cards */
-
-  .experiences-format {
-    width: calc(100% - 28px);
-
-    margin-left: 28px;
-
-    padding: 22px 18px;
-
-    border-radius: 18px;
-
-    box-sizing: border-box;
-  }
-
-  /* Dot */
-
-  .timeline-dot {
-    width: 16px;
-    height: 16px;
-
-    left: -22px !important;
-
-    top: 28px;
-  }
-
-  /* Text */
-
-  .experiences-format h3 {
-    font-size: 15px;
-
-    margin-bottom: 10px;
-  }
-
-  .experience-tag {
-    font-size: 13px;
-
-    padding: 6px 14px;
-
-    margin-bottom: 14px;
-  }
-
-  .experiences-format h2 {
-    font-size: 22px;
-
-    line-height: 1.4;
-
-    margin-bottom: 16px;
-  }
-
-  .experiences-format p {
-    font-size: 14px;
-
-    line-height: 1.9;
-
-    word-break: break-word;
+  .exp-sidebar {
+    position: static;
   }
 }
 
 @media (max-width: 480px) {
-
   .experiences {
-    padding: 80px 4%;
+    padding: 64px 16px;
   }
 
-  .experiences-title h1 {
-    font-size: 34px;
-  }
-
-  .experiences-format {
-    width: calc(100% - 24px);
-
-    margin-left: 24px;
-
-    padding: 18px 15px;
-  }
-
-  .timeline-line {
-    left: 12px;
-  }
-
-  .timeline-dot {
-    left: -19px !important;
-
-    width: 14px;
-    height: 14px;
-  }
-
-  .experiences-format h2 {
-    font-size: 20px;
-  }
-
-  .experiences-format p {
-    font-size: 13px;
-
-    line-height: 1.8;
+  .exp-row {
+    padding: 22px 12px;
   }
 }

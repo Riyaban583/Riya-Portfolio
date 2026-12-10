@@ -8,8 +8,10 @@ import AOS from 'aos'
 import 'aos/dist/aos.css'
 
 AOS.init({
-  duration: 1200,
-  once: false,
+  duration: 600,
+  easing: 'ease-out-cubic',
+  once: true,
+  offset: 60,
 })
 
 createRoot(document.getElementById('root')).render(
